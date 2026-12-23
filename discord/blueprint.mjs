@@ -15,8 +15,8 @@ export const server = {
 
 // Highest first. `perms` are names from PERMS in install.mjs.
 export const roles = [
-  { key: "manager", name: "Night Manager", color: 0xffb454, hoist: true, perms: ["KICK_MEMBERS", "BAN_MEMBERS", "MANAGE_CHANNELS", "MANAGE_MESSAGES", "MANAGE_THREADS", "MANAGE_EVENTS", "MODERATE_MEMBERS", "MUTE_MEMBERS", "MOVE_MEMBERS", "VIEW_AUDIT_LOG", "MENTION_EVERYONE"] },
-  { key: "concierge", name: "Concierge", color: 0xff7a59, hoist: true, perms: ["KICK_MEMBERS", "MANAGE_MESSAGES", "MANAGE_THREADS", "MODERATE_MEMBERS", "MUTE_MEMBERS", "MOVE_MEMBERS"] },
+  { key: "manager", name: "Night Manager", color: 0xffb454, hoist: true, perms: ["KICK_MEMBERS", "BAN_MEMBERS", "MANAGE_CHANNELS", "MANAGE_MESSAGES", "PIN_MESSAGES", "MANAGE_THREADS", "MANAGE_EVENTS", "MODERATE_MEMBERS", "MUTE_MEMBERS", "MOVE_MEMBERS", "VIEW_AUDIT_LOG", "MENTION_EVERYONE"] },
+  { key: "concierge", name: "Concierge", color: 0xff7a59, hoist: true, perms: ["KICK_MEMBERS", "MANAGE_MESSAGES", "PIN_MESSAGES", "MANAGE_THREADS", "MODERATE_MEMBERS", "MUTE_MEMBERS", "MOVE_MEMBERS"] },
   { key: "resident", name: "Permanent Resident", color: 0xf4e3c1, hoist: true },
   { key: "pink", name: "Neon Pink", color: 0xff4fa3 },
   { key: "cyan", name: "Pool Light", color: 0x3fd8e8 },
@@ -76,7 +76,7 @@ export const categories = [
       { key: "aux", type: TEXT, name: "🎧・aux-cord", topic: "One song at a time, with a reason to listen." },
       { key: "ballot", type: TEXT, name: "🗳️・whats-next", topic: "Pitch and poll the next screening." },
       { key: "screen", type: VOICE, name: "🎞️ Screening Room" },
-      { key: "ballroom", type: STAGE, name: "🎤 The Ballroom", topic: "Open mics, talks and listening parties" },
+      { key: "ballroom", type: STAGE, name: "🎤 The Ballroom" },
     ],
   },
   {

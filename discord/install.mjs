@@ -12,7 +12,7 @@ const PERMS = {
   VIEW_CHANNEL: 1n << 10n, SEND_MESSAGES: 1n << 11n, MANAGE_MESSAGES: 1n << 13n, MENTION_EVERYONE: 1n << 17n,
   CONNECT: 1n << 20n, MUTE_MEMBERS: 1n << 22n, MOVE_MEMBERS: 1n << 24n, MANAGE_EVENTS: 1n << 33n,
   MANAGE_THREADS: 1n << 34n, CREATE_PUBLIC_THREADS: 1n << 35n, CREATE_PRIVATE_THREADS: 1n << 36n,
-  SEND_MESSAGES_IN_THREADS: 1n << 38n, MODERATE_MEMBERS: 1n << 40n,
+  SEND_MESSAGES_IN_THREADS: 1n << 38n, MODERATE_MEMBERS: 1n << 40n, PIN_MESSAGES: 1n << 51n,
 };
 const ADMINISTRATOR = 1n << 3n;
 const bits = (...names) => names.reduce((sum, n) => sum | PERMS[n], 0n).toString();

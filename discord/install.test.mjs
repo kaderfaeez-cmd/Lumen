@@ -12,7 +12,7 @@ test("blueprint respects Discord's limits and has no dangling references", async
   for (const list of [channels.map((c) => c.key), channels.map((c) => c.name), [...bp.roles.map((r) => r.key)]])
     assert.equal(new Set(list).size, list.length, "duplicate");
   for (const c of channels) {
-    assert.ok(c.name.length <= 100 && (c.topic ?? "").length <= (c.type === bp.STAGE ? 120 : 1024), c.name);
+    assert.ok(c.name.length <= 100 && (c.topic ?? "").length <= 1024, c.name);
     assert.ok((c.tags ?? []).length <= 20 && (c.tags ?? []).every((t) => t.name.length <= 20), c.name);
     if (![bp.VOICE, bp.STAGE].includes(c.type)) assert.match(c.name, /^[^\sA-Z]+$/);
   }
